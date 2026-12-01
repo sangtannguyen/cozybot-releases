@@ -1,0 +1,18 @@
+{
+  "signed": {
+    "schema": 2,
+    "key_id": "cb5d406e40fc81f5",
+    "sequence": 1796140284158072,
+    "expires": "2026-12-31T15:51:22Z",
+    "latest": "1.0.36",
+    "url": "https://github.com/sangtannguyen/cozybot-releases/releases/download/v1.0.36/CozyBot-Setup-1.0.36.exe",
+    "length": 56466618,
+    "sha256": "640ff90e41341aa5ff28d727ebf3d83b5bf54c98a1d6bf0067345aba1d5573c0",
+    "notes": "",
+    "release_date": "2026-12-01",
+    "min_required": "1.0.36",
+    "floor_version": "1.0.36",
+    "rollback": false
+  },
+  "signature": "PlHfgdjmEA74bN49wrA03l2hYO3itvxRz1sYE7d/l16JSrFA9mLwZnDwXBhTK2j3X6PuWS2EQWvnQn9/kIPmDA=="
+}
