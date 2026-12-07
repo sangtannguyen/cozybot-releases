@@ -2,17 +2,17 @@
   "signed": {
     "schema": 2,
     "key_id": "cb5d406e40fc81f5",
-    "sequence": 1796644565907230,
-    "expires": "2027-01-06T11:56:04Z",
-    "latest": "1.0.48",
-    "url": "https://github.com/sangtannguyen/cozybot-releases/releases/download/v1.0.48/CozyBot-Setup-1.0.48.exe",
-    "length": 58109172,
-    "sha256": "8555da665c662b80ebd321aec7bd7ea6e6c03629af96c94ab322648ed3f39d44",
+    "sequence": 1796649683026283,
+    "expires": "2027-01-06T13:21:21Z",
+    "latest": "1.0.49",
+    "url": "https://github.com/sangtannguyen/cozybot-releases/releases/download/v1.0.49/CozyBot-Setup-1.0.49.exe",
+    "length": 58114098,
+    "sha256": "5e03c0dd3b52f24e43829d4fd36221e66e7d7004c3403e5cb28f7c4872414bfe",
     "notes": "",
     "release_date": "2026-12-07",
     "min_required": "1.0.36",
     "floor_version": "1.0.36",
     "rollback": false
   },
-  "signature": "Lk6fOEvGo0VxcKGaNzy7H6n+meyzOzhrcSgsahHvgzF2k0waDEFrOJ12s7ZNN11+wH7vhPXhxo0sI7qNfHH+Dg=="
+  "signature": "1s4CXMLibQEMsVT2ICYlDtnX+oihMoT5Ltu6FOHN/4sDbvHRguYaHzTmOpaPd1SNcUuA6iQMdvSkvCIMhPflDw=="
 }
